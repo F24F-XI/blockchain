@@ -1,0 +1,14 @@
+out/
+cache/
+broadcast/
+hasil/
+otomasi/_kerja/
+jalur_qr/dokumen/*.pdf
+jalur_qr/dokumen/manifest.json
+.env
+*.key
+keystore/
+.venv/
+__pycache__/
+node_modules/
+.DS_Store

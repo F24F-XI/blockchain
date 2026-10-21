@@ -1,0 +1,9 @@
+{
+  "name": "sbt-diploma-fuzzing",
+  "private": true,
+  "description": "Companion package providing ethers.js for the QR verification page and hash checks.",
+  "dependencies": {
+    "ethers": "6.17.0"
+  },
+  "type": "module"
+}
